@@ -1,0 +1,28 @@
+title: 'Process Ghosting Detection via Sysmon Events 25, 255, or CommandLine'
+id: '3f3c0b68-4f62-4e04-a1e3-47ba53a64f5a'
+status: 'experimental'
+description: 'Detects process ghosting attempts using Sysmon Event ID 25, Event ID 255, or suspicious command line including calc.exe'
+author: 'ing.seif'
+date: 2025-05-06
+modified: 2025-05-06
+tags:
+    - attack.defense_evasion
+    - attack.t1055
+logsource:
+    category: process_tampering
+    product: windows
+detection:
+    selection1:
+        EventID: 25
+        Type: 'Image is locked for access'
+    selection2:
+        EventID: 255
+        ID: 'IMAGE_LOAD'
+        Description|contains: 'Failed to find process image name'
+    selection3:
+        CommandLine|contains: 'calc.exe'
+    condition: selection1 or selection2 or selection3
+falsepositives:
+    - 'Legitimate image locks or load errors by security tools'
+    - 'Benign processes invoking calc.exe on command line'
+level: high

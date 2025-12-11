@@ -1,0 +1,6 @@
+﻿  APCinjection.cpp
+  Generating code
+  Previous IPDB not found, fall back to full compilation.
+  All 119 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+  Finished generating code
+  APCinjection.vcxproj -> C:\injection\APC\APCinjection\x64\Release\APCinjection.exe

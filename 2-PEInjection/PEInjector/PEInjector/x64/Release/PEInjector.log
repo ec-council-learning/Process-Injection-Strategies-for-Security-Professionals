@@ -1,0 +1,7 @@
+﻿  PEInjector.cpp
+  Generating code
+  5 of 6 functions (83.3%) were compiled, the rest were copied from previous compilation.
+    1 functions were new in current compilation
+    0 functions had inline decision re-evaluated but remain unchanged
+  Finished generating code
+  PEInjector.vcxproj -> C:\injection\PEInjection\PEInjector\x64\Release\PEInjector.exe

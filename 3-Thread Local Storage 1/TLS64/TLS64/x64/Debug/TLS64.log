@@ -1,0 +1,14 @@
+﻿  TLS64.cpp
+C:\injection\Thread Local Storage 1\TLS64\tlsInject.h(70,28): warning C4267: '=': conversion from 'size_t' to 'DWORD', possible loss of data
+  (compiling source file 'TLS64.cpp')
+  
+C:\injection\Thread Local Storage 1\TLS64\tlsInject.h(83,37): warning C4267: '=': conversion from 'size_t' to 'DWORD', possible loss of data
+  (compiling source file 'TLS64.cpp')
+  
+C:\injection\Thread Local Storage 1\TLS64\tlsInject.h(84,34): warning C4267: '=': conversion from 'size_t' to 'DWORD', possible loss of data
+  (compiling source file 'TLS64.cpp')
+  
+C:\injection\Thread Local Storage 1\TLS64\tlsInject.h(85,37): warning C4267: '=': conversion from 'size_t' to 'DWORD', possible loss of data
+  (compiling source file 'TLS64.cpp')
+  
+  TLS64.vcxproj -> C:\injection\Thread Local Storage 1\TLS64\x64\Debug\TLS64.exe
